@@ -6,7 +6,7 @@ Setup guide with screenshots: https://plandalf.com/docs/websites/pluxml
 
 ## Install
 
-Tested on PluXml 5.8.23 with PHP 8.4.19. Extract [plxPlandalf-1.0.0.zip](https://github.com/plandalf/pluxml-plandalf/releases/download/v1.0.0/plxPlandalf-1.0.0.zip) into plugins/. In the administrator plugin list select plxPlandalf in the inactive list and activate it.
+Tested on PluXml 5.8.23 with PHP 8.4.19. Extract [plxPlandalf-1.0.1.zip](https://github.com/plandalf/pluxml-plandalf/releases/download/v1.0.1/plxPlandalf-1.0.1.zip) into plugins/. In the administrator plugin list select plxPlandalf in the inactive list and activate it.
 
 Open its configuration to change admin.plandalf.dev to your shop host ending in .plandalf.dev. Deadline timers need your shop's own host. Live is the default. Add your site's address in Plandalf under Settings > Advanced > Test domains and connect a Stripe test account. Without both the checkout is live even when you choose Test.
 
